@@ -32,7 +32,9 @@ function App() {
     <div>
       <div>
         <Header />
-        <Outlet />
+        <main>
+          <Outlet />
+        </main>
         <Footer />
       </div>
     </div>
