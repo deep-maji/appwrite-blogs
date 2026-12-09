@@ -1,6 +1,6 @@
 import { useId } from "react";
 
-export default function inpute({
+export default function Input({
   label,
   className = "",
   type = "text",
